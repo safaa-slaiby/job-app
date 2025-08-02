@@ -1,0 +1,2 @@
+C:/Users/Lenovo/StudioProjects/jobmoduleapp/android/app/.cxx/Debug/4u5h4j37/armeabi-v7a/CMakeFiles/edit_cache.dir
+C:/Users/Lenovo/StudioProjects/jobmoduleapp/android/app/.cxx/Debug/4u5h4j37/armeabi-v7a/CMakeFiles/rebuild_cache.dir
